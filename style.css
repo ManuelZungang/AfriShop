@@ -58,3 +58,49 @@ header nav a:hover {
 .btn:hover {
   background-color: #183a26;
 }
+
+#produits {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f9f9f6;
+}
+
+#produits h2 {
+  color: #214e34;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+}
+
+.catalogue {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+
+.carte {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 280px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.carte img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.carte h3 {
+  color: #214e34;
+  margin: 15px 0 8px;
+}
+
+.carte .prix {
+  font-weight: bold;
+  color: #214e34;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
